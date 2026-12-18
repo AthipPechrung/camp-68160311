@@ -9,6 +9,7 @@
     we edit on github.com
     <h1>My profile</h1>
     <p>Name : Athip Pechrung</p>
+    <p>My favorite Food : ผัดกะเพรา</p>
 
     <p>My hobbie</p>
     <ul>
