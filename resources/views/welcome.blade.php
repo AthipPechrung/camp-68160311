@@ -1,99 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-    <title>Workshop#HTML-FORM</title>
-    <link rel="stylesheet" href="asset\mystyle.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Workshop#HTML-FORM</title>
+    <link rel="stylesheet" href="asset/mystyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <h1>Workshop#HTML-FORM</h1>
-    <table>
-        <form>
-            <tr class="col">
-            <!--Fname buttons-->
+    <div class="form-card">
+        <h1 class="form-title">Workshop #HTML-FORM</h1>
+        <p class="form-subtitle">กรุณากรอกข้อมูลส่วนตัวให้ครบถ้วน</p>
 
-            <td><label for="fname">ชื่อ  &nbsp;</label></td>
-            <td><input type="text" id="fname" name="fname"><br></td>
-            </tr>
-            <!--Lname buttons-->
-            <tr>
-            <td><label for="lname">สกุล &nbsp;</label></td>
-            <td><input type="text" id="lname" name="lname"><br></td>
-            </tr>
-            <!--date buttons-->
-            <tr>
-            <td><label for="date">วัน/เดือน/ปีเกิด  &nbsp;</label></td>
-            <td><input type="date" id="date" name="date"><br></td>
-            </tr>
-            <!--age buttons-->
-            <tr>
-            <td><label for="age">อายุ  &nbsp;</label></td>
-            <td><input type="text" id="age" name="age"><br></td>
-            </tr>
-            <!--radio buttons-->
-            <tr>
-            <td><label for="gender">เพศ  &nbsp;</label></td>
-            <td>
-                <input type="radio" id="male" name="gender" value="male">
-                <label for="male">ชาย</label>
-                <input type="radio" id="female" name="gender" value="female">
-                <label for="female">หญิง</label><br>
-            </td>
-            </tr>
-            </div>
-            <!--file buttons-->
-            <tr>
-            <td><label for="photo">รูป &nbsp;</label></td>
-            <td><input type="file" id="photo" name="photo"><br></td>
-            </tr>
-            <!--locate buttons-->
-            <tr>
-            <td><label for="address">ที่อยู่</label></td>
-            <td><textarea id="address" rows="6" cols="40"></textarea></td>
-            </tr>
-            <!--fav buttons-->
-            <tr>
-            <td><label for="fav">สีที่ชอบ  &nbsp;</label></td>
-            <td>
-            <select id="fav" name="fav">
-                <option value="red">สีแดง</option>
-                <option value="blue">สีน้ำเงิน</option>
-                <option value="green">สีเขียว</option>
-                <option value="yellow">สีเหลือง</option><br>
-            </select>
-            </div>
-            <!--music type buttons-->
-            <tr>
-            <td><label for="type">แนวเพลงที่ชอบ  &nbsp;</label></td>
-            <td>
-            <input type="radio" id="forlife" name="type" value="forlife">
-            <label for="forlife">เพื่อชีวิต</label>
-            <input type="radio" id="Esan" name="type" value="Esan">
-            <label for="Esan">ลูกทุ่ง</label>
-            <input type="radio" id="another" name="type" value="another">
-            <label for="another">อื่นๆ</label><br>
-            </div>
-
-            <!--checkbox buttons-->
-            <tr>
-            <td><label for="hobby">ยินยอมให้เก็บข้อมูล  &nbsp;</label></td>
-            <td><input type="checkbox" id="hobby" name="hobby" value="hobby"></td>
-            </tr>
-
-            <!--reset - submit buttons-->
-            <tr>
-            <td colspan="2" style="text-align: center;">
-            <input type="reset" value="Reset">
-            <input type="submit" value="Submit">
-            </td>
-            </tr>
-
-
-    </form>
-    </table>
+        <form action="#" method="post">
+            <table class="form-table">
+                <!-- ชื่อ -->
+                <tr>
+                    <td class="label-col"><label for="fname">ชื่อ</label></td>
+                    <td class="input-col"><input type="text" id="fname" name="fname" placeholder="ระบุชื่อจริง"></td>
+                </tr>
+                <!-- สกุล -->
+                <tr>
+                    <td class="label-col"><label for="lname">สกุล</label></td>
+                    <td class="input-col"><input type="text" id="lname" name="lname" placeholder="ระบุนามสกุล"></td>
+                </tr>
+                <!-- วัน/เดือน/ปีเกิด -->
+                <tr>
+                    <td class="label-col"><label for="date">วัน/เดือน/ปีเกิด</label></td>
+                    <td class="input-col"><input type="date" id="date" name="date"></td>
+                </tr>
+                <!-- อายุ -->
+                <tr>
+                    <td class="label-col"><label for="age">อายุ</label></td>
+                    <td class="input-col"><input type="number" id="age" name="age" min="1" max="120" placeholder="ระบุอายุ (ปี)"></td>
+                </tr>
+                <!-- เพศ -->
+                <tr>
+                    <td class="label-col"><label>เพศ</label></td>
+                    <td class="input-col radio-group">
+                        <label class="radio-label">
+                            <input type="radio" id="male" name="gender" value="male"> ชาย
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" id="female" name="gender" value="female"> หญิง
+                        </label>
+                    </td>
+                </tr>
+                <!-- รูป -->
+                <tr>
+                    <td class="label-col"><label for="photo">รูปถ่าย</label></td>
+                    <td class="input-col"><input type="file" id="photo" name="photo" accept="image/*"></td>
+                </tr>
+                <!-- ที่อยู่ -->
+                <tr>
+                    <td class="label-col align-top"><label for="address">ที่อยู่</label></td>
+                    <td class="input-col"><textarea id="address" name="address" rows="4" placeholder="ระบุที่อยู่ปัจจุบัน..."></textarea></td>
+                </tr>
+                <!-- สีที่ชอบ -->
+                <tr>
+                    <td class="label-col"><label for="fav">สีที่ชอบ</label></td>
+                    <td class="input-col">
+                        <select id="fav" name="fav">
+                            <option value="red">สีแดง</option>
+                            <option value="blue">สีน้ำเงิน</option>
+                            <option value="green">สีเขียว</option>
+                            <option value="yellow">สีเหลือง</option>
+                        </select>
+                    </td>
+                </tr>
+                <!-- แนวเพลงที่ชอบ -->
+                <tr>
+                    <td class="label-col"><label>แนวเพลงที่ชอบ</label></td>
+                    <td class="input-col radio-group">
+                        <label class="radio-label">
+                            <input type="radio" id="forlife" name="type" value="forlife"> เพื่อชีวิต
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" id="Esan" name="type" value="Esan"> ลูกทุ่ง
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" id="another" name="type" value="another"> อื่นๆ
+                        </label>
+                    </td>
+                </tr>
+                <!-- ยินยอมให้เก็บข้อมูล -->
+                <tr>
+                    <td class="label-col"></td>
+                    <td class="input-col">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="hobby" name="hobby" value="hobby" required>
+                            <span>ยินยอมให้เก็บข้อมูลส่วนบุคคล</span>
+                        </label>
+                    </td>
+                </tr>
+                <!-- ปุ่ม Reset และ Submit -->
+                <tr>
+                    <td colspan="2" class="button-group">
+                        <input type="reset" value="ล้างข้อมูล (Reset)" class="btn btn-reset">
+                        <input type="submit" value="บันทึกข้อมูล (Submit)" class="btn btn-submit">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
 
 </body>
 </html>
