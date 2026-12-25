@@ -4,6 +4,14 @@
     margin: 0;
     padding: 0;
 }
+.h1 {
+    font-family: 'Sarabun', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 20px;
+}
 
 body {
     font-family: 'Sarabun', sans-serif;
@@ -46,7 +54,6 @@ body {
     border-bottom: 1px solid #e2e8f0;
 }
 
-/* ตารางจัดวางฟอร์ม */
 .form-table {
     width: 100%;
     border-collapse: collapse;
